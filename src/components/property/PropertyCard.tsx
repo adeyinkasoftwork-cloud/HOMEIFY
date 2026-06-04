@@ -1,12 +1,12 @@
-import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { Image } from 'expo-image';
 import { Ionicons } from '@expo/vector-icons';
+import { Image } from 'expo-image';
 import { router } from 'expo-router';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 
+import { BathIcon } from '@/components/ui/BathIcon';
 import { useTheme } from '@/core/theme/ThemeContext';
 import type { Property } from '@/core/types';
 import { usePropertyStore } from '@/stores/property-store';
-import { BathIcon } from '@/components/ui/BathIcon';
 
 interface PropertyCardProps {
   property: Property;
